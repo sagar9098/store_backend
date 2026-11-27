@@ -1,4 +1,4 @@
-import specs from '../defaults/004-indexes.json' with { type: 'json' };
+import specs from '../defaults/indexes.json' with { type: 'json' };
 import { listIndexes, sameKey, own, skuFor, skuMissing } from '../helpers.js';
 const indexName = spec => spec.options.name || Object.entries(spec.key).map(([k, v]) => k + '_' + v).join('_');
 function compatible(index, spec) {

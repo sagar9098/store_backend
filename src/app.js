@@ -9,7 +9,7 @@ import { webhook } from './modules/payments/payments.service.js';
 import routes from './routes/index.js';
 import errorHandler from './middlewares/error.middleware.js';
 import { apiLimit } from './middlewares/rate-limit.middleware.js';
-import { corsOptions } from './config/cors.js';
+import { corsOptions, isAllowedOrigin } from './config/cors.js';
 export const app = express();
 if (production) app.set('trust proxy', 1);
 app.disable('x-powered-by');
@@ -26,7 +26,7 @@ app.use(express.json({
 }), cookieParser());
 app.use('/api', (req, res, next) => {
   res.set('Cache-Control', 'no-store');
-  if (!['GET', 'HEAD', 'OPTIONS'].includes(req.method) && req.headers.origin && req.headers.origin !== config.clientUrl) return res.status(403).json({
+  if (!['GET', 'HEAD', 'OPTIONS'].includes(req.method) && req.headers.origin && !isAllowedOrigin(req.headers.origin)) return res.status(403).json({
     error: 'Origin not allowed.'
   });
   next();
@@ -44,8 +44,9 @@ app.use('/uploads', express.static(path.join(ROOT, 'uploads'), {
   setHeaders: res => res.setHeader('Cross-Origin-Resource-Policy', 'cross-origin'),
   maxAge: production ? '7d' : 0
 }));
-if (fs.existsSync(path.join(ROOT, 'frontend/dist/index.html'))) {
-  app.use(express.static(path.join(ROOT, 'frontend/dist')));
-  app.get('/{*path}', (req, res) => res.sendFile(path.join(ROOT, 'frontend/dist/index.html')));
+const frontendDist = path.resolve(ROOT, '../frontend/dist');
+if (fs.existsSync(path.join(frontendDist, 'index.html'))) {
+  app.use(express.static(frontendDist));
+  app.get('/{*path}', (req, res) => res.sendFile(path.join(frontendDist, 'index.html')));
 }
 app.use(errorHandler);

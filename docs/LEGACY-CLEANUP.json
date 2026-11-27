@@ -1,0 +1,29 @@
+{
+  "completedAt": "2026-11-27T05:38:59.326Z",
+  "database": "noore",
+  "backup": ".local\\before-legacy-cleanup-2026-11-27T05-38-57-371Z.json",
+  "deleted": {
+    "reviews": 0,
+    "inventorytransactions": 0,
+    "returnrequests": 0,
+    "refunds": 0,
+    "auditlogs": 0,
+    "notifications": 0,
+    "orders": 4,
+    "products": 8,
+    "media": 13,
+    "categories": 3,
+    "attributes": 5,
+    "_migration_history": 6
+  },
+  "usersUpdated": 2,
+  "settingsFieldsUpdated": 8,
+  "productsRemaining": 16,
+  "ordersRemaining": 6,
+  "adminRetained": true,
+  "migrations": [
+    "001-treandythread",
+    "002-home-content"
+  ],
+  "verified": true
+}

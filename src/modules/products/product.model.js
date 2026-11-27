@@ -2,6 +2,7 @@ import mongoose from 'mongoose';
 import { variantSku } from './variant-sku.js';
 import { Schema, model, address, layer, transform } from '../../shared/helpers/model-schemas.js';
 const productSchema = new Schema({
+  displayOrder: { type: Number, default: 1000 },
   brand: { type: String, default: '' },
   audience: { type: String, default: 'Women' },
   subcategory: { type: String, default: '' },

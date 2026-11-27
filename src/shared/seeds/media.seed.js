@@ -6,13 +6,13 @@ import { Product, Order, Setting, Media } from '../../models.js';
 import { cloudinaryCredentials, uploadCloudinary } from '../../modules/media/media.service.js';
 
 // Persist each completed upload so a failed seed resumes without uploading it again.
-export async function prepareSeedMedia() {
+export async function prepareSeedMedia({directories=['figma']}={}) {
   const { cloud } = await cloudinaryCredentials();
   const key = 'seed-cloudinary-media';
   const saved = await Setting.findOne({ key }).lean();
   const files = saved?.value?.cloud === cloud ? { ...saved.value.files } : {};
   const urls = {};
-  for (const directory of ['hq', 'layers']) {
+  for (const directory of directories) {
     const folder = path.join(ROOT, 'assets', 'images', directory);
     const names = (await fs.readdir(folder)).filter(name => name.endsWith('.png')).sort();
     if (!names.length) throw new Error(`Seed images missing from ${folder}`);

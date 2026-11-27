@@ -72,6 +72,7 @@ export async function listProducts(input) {
     rating: { rating: -1, reviewCount: -1 },
     discount: { discountPercent: -1 }
   }[input.sort] || {
+    displayOrder: 1,
     featured: -1,
     createdAt: 1
   };
@@ -88,6 +89,6 @@ export async function listProducts(input) {
 }
 export async function getProduct(slug) {
   const p = await repository.bySlug(slug);
-  if (!p) fail(404, 'This lehenga could not be found.');
+  if (!p) fail(404, 'This product could not be found.');
   return p;
 }

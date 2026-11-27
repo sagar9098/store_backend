@@ -1,5 +1,5 @@
 import { connectDatabase, closeDatabase } from '../../config/database.js';
-import { seedDatabase } from './catalog.seed.js';
+import { seedDatabase } from './treandythread.seed.js';
 try {
   await connectDatabase();
   console.log('Seed complete:', await seedDatabase({

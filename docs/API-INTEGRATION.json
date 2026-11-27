@@ -1,0 +1,930 @@
+{
+  "verification": "Source-level integration inventory. Runtime scenario results are reported separately; this does not assert that every payload combination was browser-tested.",
+  "endpoints": 96,
+  "browserEndpoints": 93,
+  "webhookEndpoints": 2,
+  "operationalEndpoints": 1,
+  "missing": [],
+  "routes": [
+    {
+      "method": "PUT",
+      "path": "/api/account/bag",
+      "backend": "backend/src/modules/users/user.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/store/store.bloc.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/account/evidence",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/returns/pages/ReturnRequestPage.tsx"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/account/notifications/:id",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/users/pages/NotificationsPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/account/notifications",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/users/pages/NotificationsPage.tsx"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/account/password",
+      "backend": "backend/src/modules/users/user.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/auth/pages/PasswordPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/account/refunds",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/returns/pages/RefundsPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/account/returns/:id/cancel",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/returns/pages/ReturnRequestPage.tsx",
+        "frontend/src/features/returns/pages/ReturnsPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/account/returns",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/returns/pages/ReturnRequestPage.tsx",
+        "frontend/src/features/returns/pages/ReturnsPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/account/returns",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/returns/pages/ReturnRequestPage.tsx",
+        "frontend/src/features/returns/pages/ReturnsPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/account/wishlist",
+      "backend": "backend/src/modules/users/user.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/wishlist/pages/WishlistPage.tsx"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/account",
+      "backend": "backend/src/modules/users/user.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/users/services/user.api.ts",
+        "frontend/src/features/users/pages/AddressesPage.tsx"
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/attributes/:id",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/attributes/:id",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/attributes",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/attributes",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/audit",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/carriers/:id",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/carriers/:id",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/carriers",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/carriers",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/categories/:id",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/categories/:id",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/categories",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/categories",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/coupons/:id",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/coupons",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/coupons",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/customers/:id/status",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/customers/:id",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/customers",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/dashboard",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/hooks/useDashboard.ts"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/integrations",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/IntegrationsPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/inventory",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/inventory",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/media",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/media",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/messages/:id/read",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/messages",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/orders/:id",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/orders",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/admin/products/:id",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/products/:id",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/products",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/products",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/refunds/:id/refresh",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/refunds/manual",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/refunds",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/refunds",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/reports",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ReportsPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/returns/:id/refund",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/returns/:id",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/returns",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/reviews/:id",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/reviews",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/settings",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/SettingsPage.tsx"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/settings",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/SettingsPage.tsx"
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/api/admin/staff/:id",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/staff",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/admin/staff",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/subscribers",
+      "backend": "backend/src/modules/admin/admin.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/dashboard/pages/ResourcePage.tsx",
+        "frontend/src/features/dashboard/constants/resources.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/forgot-password",
+      "backend": "backend/src/modules/auth/recovery.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/auth/pages/AuthPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/guest-access/request",
+      "backend": "backend/src/modules/auth/recovery.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/auth/pages/AuthPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/guest-access",
+      "backend": "backend/src/modules/auth/recovery.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/auth/pages/AuthPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/guest",
+      "backend": "backend/src/modules/auth/recovery.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/checkout/pages/CheckoutPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/login",
+      "backend": "backend/src/modules/auth/auth.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/auth/services/auth.api.ts",
+        "frontend/src/store/store.bloc.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/logout",
+      "backend": "backend/src/modules/auth/auth.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/auth/services/auth.api.ts",
+        "frontend/src/store/store.bloc.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/auth/me",
+      "backend": "backend/src/modules/auth/auth.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/auth/services/auth.api.ts",
+        "frontend/src/store/store.bloc.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/mobile/verification",
+      "backend": "backend/src/modules/auth/recovery.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/auth/pages/VerifyPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/register",
+      "backend": "backend/src/modules/auth/auth.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/auth/services/auth.api.ts",
+        "frontend/src/store/store.bloc.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/reset-password",
+      "backend": "backend/src/modules/auth/recovery.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/auth/pages/AuthPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/verification",
+      "backend": "backend/src/modules/auth/recovery.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/auth/pages/VerifyPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/verify-email",
+      "backend": "backend/src/modules/auth/recovery.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/auth/pages/VerifyPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/auth/verify-mobile",
+      "backend": "backend/src/modules/auth/recovery.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/auth/pages/VerifyPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/carriers",
+      "backend": "backend/src/modules/shipping/shipping.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/checkout/pages/CheckoutPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/catalog/categories",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/catalog/pages/CatalogPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/catalog/facets",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/catalog/pages/CatalogPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout/quote",
+      "backend": "backend/src/modules/orders/orders.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/checkout/services/checkout.api.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/contact",
+      "backend": "backend/src/modules/content/content.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/content/pages/ContactPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/health",
+      "backend": "backend/src/modules/content/content.routes.js",
+      "owner": "operational",
+      "files": [
+        "backend/scripts/verify-local.js"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/newsletter",
+      "backend": "backend/src/modules/content/content.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/content/pages/NewsletterPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/orders/:id/cancellation-request",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/orders/pages/OrderDetailsPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/orders/:id/cancel",
+      "backend": "backend/src/modules/orders/orders.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/orders/pages/OrderDetailsPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/:id/invoice",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/orders/pages/OrderDetailsPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/orders/:id/retry",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/orders/pages/OrderDetailsPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/orders/:id/verify",
+      "backend": "backend/src/modules/orders/orders.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/checkout/services/payments.api.ts"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders/:id",
+      "backend": "backend/src/modules/orders/orders.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/orders/pages/OrderDetailsPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/orders",
+      "backend": "backend/src/modules/orders/orders.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/orders/pages/OrdersPage.tsx",
+        "frontend/src/features/checkout/pages/CheckoutPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/orders",
+      "backend": "backend/src/modules/orders/orders.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/orders/pages/OrdersPage.tsx",
+        "frontend/src/features/checkout/pages/CheckoutPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/products/:id/reviews",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/catalog/pages/ProductDetailsPage.tsx"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/products/:id/reviews",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/catalog/pages/ProductDetailsPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/products/:slug",
+      "backend": "backend/src/modules/products/product.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/catalog/pages/ProductDetailsPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/products",
+      "backend": "backend/src/modules/products/product.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/catalog/pages/CatalogPage.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/search/suggestions",
+      "backend": "backend/src/modules/operations/operations.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/components/common/Header.tsx"
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/api/site",
+      "backend": "backend/src/modules/content/content.routes.js",
+      "owner": "browser UI",
+      "files": [
+        "frontend/src/features/storefront/services/site.api.ts"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/webhooks/razorpay",
+      "backend": "backend/src/app.js",
+      "owner": "provider-to-server webhook",
+      "files": [
+        "backend/src/modules/payments/payments.service.js",
+        "backend/tests/integration/payments-design.test.js"
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/api/webhooks/stripe",
+      "backend": "backend/src/app.js",
+      "owner": "provider-to-server webhook",
+      "files": [
+        "backend/src/modules/payments/payments.service.js",
+        "backend/tests/integration/payments-design.test.js"
+      ]
+    }
+  ]
+}

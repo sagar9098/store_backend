@@ -81,7 +81,7 @@ async function setupPayment(order, user) {
       currency: 'INR',
       name: (await Setting.findOne({
         key: 'site'
-      }))?.value.brand || 'Nooré',
+      }))?.value.brand || 'trendythread',
       prefill: {
         name: user.name,
         email: user.contactEmail || user.email,
@@ -97,7 +97,7 @@ async function setupPayment(order, user) {
       cancel_url: config.clientUrl + '/payment/cancel?order=' + order._id,
       customer_email: user.contactEmail || user.email,
       'line_items[0][price_data][currency]': 'inr',
-      'line_items[0][price_data][product_data][name]': 'Nooré order ' + order.number,
+      'line_items[0][price_data][product_data][name]': ((await Setting.findOne({ key: 'site' }))?.value.brand || 'trendythread') + ' order ' + order.number,
       'line_items[0][price_data][unit_amount]': String(order.total * 100),
       'line_items[0][quantity]': '1',
       'metadata[orderId]': String(order._id),

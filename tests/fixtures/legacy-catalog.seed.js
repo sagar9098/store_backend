@@ -1,17 +1,17 @@
 import bcrypt from 'bcryptjs';
-import defaultExperience from './experience.json' with { type: 'json' };
-import { Product, User, Order, Coupon, Setting, Media, Carrier } from '../../models.js';
-import { config, ROOT, production } from '../../config/env.js';
+import defaultExperience from './legacy-experience.json' with { type: 'json' };
+import { Product, User, Order, Coupon, Setting, Media, Carrier } from '../../src/models.js';
+import { config, ROOT, production } from '../../src/config/env.js';
 import fs from 'node:fs';
 import path from 'node:path';
-import { prepareSeedMedia, migrateSeedMedia } from './media.seed.js';
-import { ensureCatalogMetadata } from '../../modules/operations/catalog.service.js';
+import { prepareSeedMedia, migrateSeedMedia } from '../../src/shared/seeds/media.seed.js';
+import { ensureCatalogMetadata } from '../../src/modules/operations/catalog.service.js';
 export const seedCatalog = [['floral-pink-lehenga', 'Floral Pink Lehenga', 12999, 16999, 'Party Wear', 'Pink', '#ed99b5', 'Net', 'pink-product', 'New', 'pink'], ['royal-red-bridal-lehenga', 'Royal Red Bridal Lehenga', 24999, 29999, 'Bridal', 'Red', '#a51629', 'Silk', 'red-product', 'Best Seller', 'red'], ['designer-ivory-lehenga', 'Designer Ivory Lehenga', 18999, 22999, 'Designer', 'Ivory', '#e4cfab', 'Silk', 'ivory-product', 'Trending', 'ivory'], ['lavender-party-wear', 'Lavender Party Wear', 14999, 18999, 'Party Wear', 'Lavender', '#bda9d8', 'Net', 'lavender-product', '', 'lavender'], ['maroon-wedding-lehenga', 'Maroon Wedding Lehenga', 20999, 25999, 'Reception', 'Maroon', '#6f162c', 'Velvet', 'maroon-product', '', 'maroon'], ['peach-designer-lehenga', 'Peach Designer Lehenga', 15999, 19999, 'Designer', 'Pink', '#ecb3b0', 'Georgette', 'pink-product', '', 'pink'], ['heritage-red-silk-lehenga', 'Heritage Red Silk Lehenga', 28999, 34999, 'Bridal', 'Red', '#a51629', 'Silk', 'red-product', '', 'red'], ['ivory-garden-lehenga', 'Ivory Garden Lehenga', 21999, 26999, 'Reception', 'Ivory', '#e4cfab', 'Georgette', 'ivory-product', '', 'ivory']];
 export async function seedDatabase({
   force = false, cloudinary = production
 } = {}) {
   if (!config.adminPassword) throw new Error('Set ADMIN_PASSWORD before seeding a production database.');
-  const mediaUrls = cloudinary ? await prepareSeedMedia() : {};
+  const mediaUrls = cloudinary ? await prepareSeedMedia({ directories: ['hq', 'layers'] }) : {};
   if (cloudinary) await migrateSeedMedia(mediaUrls);
   const image = name => mediaUrls['/assets/images/hq/' + name + '.png'] || '/assets/images/hq/' + name + '.png';
   const layer = name => mediaUrls['/assets/images/layers/' + name + '.png'] || '/assets/images/layers/' + name + '.png';

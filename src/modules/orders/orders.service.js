@@ -191,7 +191,7 @@ export async function createOrder(user, payload) {
         _id: newOrderId, ...snapshot, seller,
         address: payload.address, billingAddress: payload.billingAddress || payload.address,
         user: user._id,
-        number: 'NOOR' + Date.now().toString().slice(-9) + crypto.randomInt(100, 999),
+        number: 'TT' + Date.now().toString().slice(-9) + crypto.randomInt(100, 999),
         requestId: payload.requestId,
         paymentMethod: payload.paymentMethod,
         payment: {

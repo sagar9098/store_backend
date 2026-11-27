@@ -1,0 +1,469 @@
+{
+  "storefront": {
+    "catalogHero": "/assets/images/figma/listing-hero-banner.png",
+    "catalogTitle": "Ethnic Wear",
+    "catalogSubtitle": "Timeless tradition with a modern touch.",
+    "editorials": [
+      {
+        "title": "Ethnic Elegance",
+        "subtitle": "For Every Occasion",
+        "image": "/assets/images/figma/home-ethnic-banner.png",
+        "cta": "Explore Ethnic",
+        "to": "/products?category=Ethnic%20Wear"
+      },
+      {
+        "title": "Everyday Western Looks",
+        "subtitle": "",
+        "image": "/assets/images/figma/home-western-banner.png",
+        "cta": "Shop Western",
+        "to": "/products?category=Western%20Wear"
+      }
+    ],
+    "accessories": {
+      "title": "Accessories",
+      "subtitle": "Complete Your Look",
+      "image": "/assets/images/figma/accessories-banner.png",
+      "cta": "Shop Accessories",
+      "to": "/products?category=Accessories"
+    },
+    "campaigns": [
+      {
+        "title": "Festive Collection",
+        "subtitle": "Tradition Meets Trend",
+        "image": "/assets/images/figma/home-festive-banner.png",
+        "cta": "Shop Now",
+        "to": "/products?category=Ethnic%20Wear"
+      },
+      {
+        "title": "Co-ord Sets",
+        "subtitle": "Made for Modern You",
+        "image": "/assets/images/figma/home-coord-full-banner.png",
+        "cta": "Explore",
+        "to": "/products?category=Western%20Wear"
+      }
+    ],
+    "styleCategories": [
+      {
+        "title": "Co-ord Sets",
+        "subtitle": "Trendy & Comfortable",
+        "image": "/assets/images/figma/home-coord-model.png",
+        "cta": "Shop Now",
+        "to": "/products?category=Western%20Wear"
+      },
+      {
+        "title": "Kurtis",
+        "subtitle": "For All Days",
+        "image": "/assets/images/figma/home-kurti-model.png",
+        "cta": "Shop Now",
+        "to": "/products?category=Ethnic%20Wear"
+      },
+      {
+        "title": "Bottom Wear",
+        "subtitle": "Style from Every Angle",
+        "image": "/assets/images/figma/home-bottom-model.png",
+        "cta": "Shop Now",
+        "to": "/products?category=Bottom%20Wear"
+      }
+    ],
+    "occasions": [
+      {
+        "title": "Festive Wear",
+        "subtitle": "",
+        "image": "/assets/images/figma/home-occasion-0.png",
+        "cta": "Shop Now",
+        "to": "/products?q=Festive"
+      },
+      {
+        "title": "Office Wear",
+        "subtitle": "",
+        "image": "/assets/images/figma/home-occasion-1.png",
+        "cta": "Shop Now",
+        "to": "/products?q=Kurti"
+      },
+      {
+        "title": "Casual Wear",
+        "subtitle": "",
+        "image": "/assets/images/figma/home-occasion-2.png",
+        "cta": "Shop Now",
+        "to": "/products"
+      },
+      {
+        "title": "Party Wear",
+        "subtitle": "",
+        "image": "/assets/images/figma/home-occasion-3.png",
+        "cta": "Shop Now",
+        "to": "/products?q=Anarkali"
+      },
+      {
+        "title": "Vacation Wear",
+        "subtitle": "",
+        "image": "/assets/images/figma/home-occasion-4.png",
+        "cta": "Shop Now",
+        "to": "/products"
+      },
+      {
+        "title": "Daily Wear",
+        "subtitle": "",
+        "image": "/assets/images/figma/home-occasion-5.png",
+        "cta": "Shop Now",
+        "to": "/products"
+      }
+    ]
+  },
+  "commerce": {
+    "notifyOrderUpdates": true,
+    "emailOrderUpdates": false,
+    "returnDays": 7,
+    "returnsEnabled": true,
+    "exchangeEnabled": true,
+    "taxRate": 0,
+    "taxIncluded": false,
+    "maintenance": false,
+    "maintenanceMessage": "Our studio is taking a short break. Please check back soon.",
+    "gstin": ""
+  },
+  "experience": {
+    "home": {
+      "bestsellersTitle": "Our Bestsellers",
+      "bestsellersSubtitle": "Loved by thousands of women",
+      "rental": {
+        "enabled": true,
+        "eyebrow": "A celebration, a beautiful memory",
+        "title": "Wear the moment. Rent the outfit.",
+        "subtitle": "Extraordinary craftsmanship, for the days that matter. Choose your dates. Find your perfect fit.",
+        "cta": "Explore Rentals",
+        "link": "/products?mode=rent",
+        "image": "/assets/images/figma/listing-product-0.png"
+      },
+      "audiences": [
+        {
+          "label": "Women",
+          "to": "/products?audience=Women"
+        },
+        {
+          "label": "Men",
+          "to": "/products?audience=Men"
+        },
+        {
+          "label": "Kids",
+          "to": "/products?audience=Kids"
+        }
+      ],
+      "sections": [
+        {
+          "title": "New Arrivals",
+          "subtitle": "New pieces for your next celebration",
+          "source": "newest",
+          "limit": 4,
+          "enabled": true
+        },
+        {
+          "title": "Trending Now",
+          "subtitle": "Styles catching every eye",
+          "source": "trending",
+          "limit": 4,
+          "enabled": true
+        }
+      ]
+    },
+    "newsletter": {
+      "enabled": true,
+      "title": "Join Our Fashion Family",
+      "subtitle": "Get exclusive offers, new arrivals & more.",
+      "button": "Subscribe"
+    },
+    "benefits": [
+      {
+        "icon": "truck",
+        "title": "Delivery",
+        "subtitle": "Choose an available courier at checkout"
+      },
+      {
+        "icon": "shield",
+        "title": "Secure Payments",
+        "subtitle": "Protected provider checkout"
+      },
+      {
+        "icon": "returns",
+        "title": "Easy Returns",
+        "subtitle": "Subject to our return policy"
+      },
+      {
+        "icon": "support",
+        "title": "Studio Support",
+        "subtitle": "We’re here to help"
+      }
+    ],
+    "footer": {
+      "signature": "Tradition in Every Thread",
+      "groups": [
+        {
+          "title": "Quick Links",
+          "links": [
+            {
+              "label": "Home",
+              "to": "/"
+            },
+            {
+              "label": "Collections",
+              "to": "/products"
+            },
+            {
+              "label": "Rent",
+              "to": "/products?mode=rent"
+            },
+            {
+              "label": "About",
+              "to": "/about"
+            }
+          ]
+        },
+        {
+          "title": "Customer Care",
+          "links": [
+            {
+              "label": "Contact Us",
+              "to": "/contact"
+            },
+            {
+              "label": "Returns & Exchange",
+              "to": "/returns"
+            },
+            {
+              "label": "Cancellation Policy",
+              "to": "/cancellation"
+            },
+            {
+              "label": "Size Guide",
+              "to": "/size-guide"
+            },
+            {
+              "label": "FAQs",
+              "to": "/faq"
+            }
+          ]
+        }
+      ]
+    },
+    "collection": {
+      "title": "Our Collections",
+      "subtitle": "Discover timeless elegance in every stitch.",
+      "rentalTitle": "The Rental Edit",
+      "rentalSubtitle": "Your dream outfit, for your special dates.",
+      "image": "/assets/images/figma/listing-product-0.png"
+    },
+    "campaign": {
+      "enabled": true,
+      "title": "Crafted for your special day",
+      "image": "/assets/images/figma/listing-product-0.png",
+      "cta": "Discover Bridal",
+      "link": "/products?category=Bridal"
+    },
+    "faq": [
+      {
+        "question": "Can I buy or rent a outfit?",
+        "answer": "Each product shows its available purchase and rental options. Select your dates for rental availability."
+      },
+      {
+        "question": "How do I choose a size?",
+        "answer": "Use our size guide and contact the studio for help with fittings."
+      },
+      {
+        "question": "Where can I track my order?",
+        "answer": "Open My Orders to see the current status and courier tracking details."
+      },
+      {
+        "question": "Can I return an item?",
+        "answer": "Eligible delivered purchases can be requested from the order details within the configured return period."
+      }
+    ],
+    "sizeChart": {
+      "title": "Find Your Perfect Fit",
+      "subtitle": "Measurements in inches. For custom fitting, contact our studio.",
+      "rows": [
+        {
+          "size": "S",
+          "bust": "34",
+          "waist": "28",
+          "hip": "38"
+        },
+        {
+          "size": "M",
+          "bust": "36",
+          "waist": "30",
+          "hip": "40"
+        },
+        {
+          "size": "L",
+          "bust": "38",
+          "waist": "32",
+          "hip": "42"
+        },
+        {
+          "size": "XL",
+          "bust": "40",
+          "waist": "34",
+          "hip": "44"
+        },
+        {
+          "size": "XXL",
+          "bust": "42",
+          "waist": "36",
+          "hip": "46"
+        }
+      ],
+      "note": "These are general body measurements. Semi-stitched garments require final fitting."
+    },
+    "cartOffer": {
+      "enabled": true,
+      "title": "Get 10% OFF",
+      "subtitle": "on your first order",
+      "code": "WELCOME10"
+    }
+  },
+  "seo": {
+    "title": "",
+    "description": "Discover bridal, designer and party wear styles to buy or rent. Find your perfect celebration style.",
+    "image": "",
+    "noIndex": false
+  },
+  "socialProof": {
+    "enabled": true,
+    "heading": "What women love about us",
+    "audienceCount": 0,
+    "audienceLabel": "women",
+    "subtitle": "Beautiful outfits. Unforgettable celebrations.",
+    "testimonials": []
+  },
+  "navigation": [
+    {
+      "label": "Ethnic Wear",
+      "to": "/products?category=Ethnic%20Wear",
+      "enabled": true
+    },
+    {
+      "label": "Western Wear",
+      "to": "/products?category=Western%20Wear",
+      "enabled": true
+    },
+    {
+      "label": "Bottom Wear",
+      "to": "/products?category=Bottom%20Wear",
+      "enabled": true
+    },
+    {
+      "label": "Party Wear",
+      "to": "/products?category=Party%20Wear",
+      "enabled": true
+    },
+    {
+      "label": "Accessories",
+      "to": "/products?category=Accessories",
+      "enabled": true
+    },
+    {
+      "label": "New Arrivals",
+      "to": "/products?sort=newest",
+      "enabled": true
+    }
+  ],
+  "pages": {
+    "about": {
+      "title": "About",
+      "body": "Please contact our customer care team for details."
+    },
+    "privacy": {
+      "title": "Privacy",
+      "body": "Please contact our customer care team for details."
+    },
+    "terms": {
+      "title": "Terms",
+      "body": "Please contact our customer care team for details."
+    },
+    "shipping": {
+      "title": "Shipping",
+      "body": "Please contact our customer care team for details."
+    },
+    "returns": {
+      "title": "Returns",
+      "body": "Please contact our customer care team for details."
+    },
+    "cancellation": {
+      "title": "Cancellation",
+      "body": "Please contact our customer care team for details."
+    }
+  },
+  "brand": "TreandyThread",
+  "tagline": "Ethnic roots. Everyday style.",
+  "logoSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 48 48\"><g fill=\"none\" stroke=\"#9b3152\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 13h20M24 13v23M18 36h12\"/><path d=\"M33 6c-16-5-29 8-25 23 3 12 17 17 27 10 8-6 7-17-1-19-7-2-12 6-7 10 4 4 11 2 14-2\"/><path d=\"m37 7-9 15\"/><ellipse cx=\"36\" cy=\"9\" rx=\"1.2\" ry=\"3.5\" transform=\"rotate(32 36 9)\"/></g></svg>",
+  "announcement": "✦ Free Shipping on Orders Above ₹999   |   Easy Returns ✦",
+  "theme": {
+    "accent": "#e91865",
+    "background": "#fcf6f3"
+  },
+  "paymentProvider": "cod",
+  "codEnabled": true,
+  "hero": {
+    "eyebrow": "",
+    "title": "Every\nStyle.\nEvery You.",
+    "subtitle": "Ethnic | Western | Party Wear | Accessories",
+    "image": "/assets/images/figma/home-hero-banner.png",
+    "background": "/assets/images/figma/home-hero-banner.png",
+    "foreground": "/assets/images/figma/home-hero-banner.png",
+    "layered": false,
+    "cta": "Shop Now",
+    "link": "/products"
+  },
+  "categories": [
+    {
+      "name": "Ethnic Wear",
+      "subtitle": "",
+      "image": "/assets/images/figma/home-category-0.png",
+      "color": "#e8d5cb",
+      "filter": "Ethnic Wear"
+    },
+    {
+      "name": "Western Wear",
+      "subtitle": "",
+      "image": "/assets/images/figma/home-category-1.png",
+      "color": "#e8d5cb",
+      "filter": "Western Wear"
+    },
+    {
+      "name": "Bottom Wear",
+      "subtitle": "",
+      "image": "/assets/images/figma/home-category-2.png",
+      "color": "#e8d5cb",
+      "filter": "Bottom Wear"
+    },
+    {
+      "name": "Party Wear",
+      "subtitle": "",
+      "image": "/assets/images/figma/home-category-3.png",
+      "color": "#e8d5cb",
+      "filter": "Party Wear"
+    },
+    {
+      "name": "Accessories",
+      "subtitle": "",
+      "image": "/assets/images/figma/home-category-4.png",
+      "color": "#e8d5cb",
+      "filter": "Accessories"
+    },
+    {
+      "name": "New Arrivals",
+      "subtitle": "",
+      "image": "/assets/images/figma/home-category-5.png",
+      "color": "#e8d5cb",
+      "filter": ""
+    }
+  ],
+  "contact": {
+    "email": "hello@treandythread.local",
+    "phone": "+91 98765 43210",
+    "address": "TreandyThreadé Studio, Jaipur, Rajasthan, India"
+  },
+  "shippingThreshold": 999,
+  "shippingFee": 99,
+  "instagram": "https://www.instagram.com/"
+}

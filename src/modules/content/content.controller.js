@@ -1,7 +1,7 @@
 import { mongoose, fs, path, crypto, ROOT, config, production, z, bcrypt, Product, User, Order, Coupon, Setting, Media, Carrier, Subscriber, Message, auth, admin, sessionCookie, publicUser, encrypt, cleanSvg, fail, publicPayments, integrations, beginPayment, verifyRazorpay, refreshStripe, calculateCart, createOrder, changeOrderStatus, loginLimit, id, email, address, image, transform, productInput, carrierInput, safeId, cartInput, couponInput, uploads, upload } from '../../shared/helpers/controller-context.js';
 export const getHealth = (req, res) => res.json({
   ok: mongoose.connection.readyState === 1,
-  service: 'noore-api'
+  service: 'trendythread-api'
 });
 export const getSite = async (req, res) => {
   const setting = await Setting.findOne({
@@ -26,7 +26,7 @@ export const postNewsletter = async (req, res) => {
     upsert: true
   });
   res.json({
-    message: 'You’re part of the Nooré family. Thank you for joining!'
+    message: 'Thank you for joining our community!'
   });
 };
 export const postContact = async (req, res) => {

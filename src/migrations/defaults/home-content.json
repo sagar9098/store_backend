@@ -1,0 +1,15 @@
+{
+  "styleCategories": [
+    {"title":"Co-ord Sets","subtitle":"Trendy & Comfortable","image":"/assets/images/figma/home-coord-model.png","cta":"Shop Now","to":"/products?category=Western%20Wear"},
+    {"title":"Kurtis","subtitle":"For All Days","image":"/assets/images/figma/home-kurti-model.png","cta":"Shop Now","to":"/products?category=Ethnic%20Wear"},
+    {"title":"Bottom Wear","subtitle":"Style from Every Angle","image":"/assets/images/figma/home-bottom-model.png","cta":"Shop Now","to":"/products?category=Bottom%20Wear"}
+  ],
+  "occasions": [
+    {"title":"Festive Wear","subtitle":"","image":"/assets/images/figma/home-occasion-0.png","cta":"Shop Now","to":"/products?q=Festive"},
+    {"title":"Office Wear","subtitle":"","image":"/assets/images/figma/home-occasion-1.png","cta":"Shop Now","to":"/products?q=Kurti"},
+    {"title":"Casual Wear","subtitle":"","image":"/assets/images/figma/home-occasion-2.png","cta":"Shop Now","to":"/products"},
+    {"title":"Party Wear","subtitle":"","image":"/assets/images/figma/home-occasion-3.png","cta":"Shop Now","to":"/products?q=Anarkali"},
+    {"title":"Vacation Wear","subtitle":"","image":"/assets/images/figma/home-occasion-4.png","cta":"Shop Now","to":"/products"},
+    {"title":"Daily Wear","subtitle":"","image":"/assets/images/figma/home-occasion-5.png","cta":"Shop Now","to":"/products"}
+  ]
+}

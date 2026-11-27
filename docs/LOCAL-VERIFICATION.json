@@ -1,0 +1,144 @@
+{
+  "scope": "Local development only",
+  "admin": {
+    "email": "admin@noore.local",
+    "role": "admin",
+    "loginVerified": true,
+    "settingsAuthorized": true,
+    "readChecks": [
+      {
+        "path": "/api/admin/dashboard",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/products",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/orders",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/customers",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/coupons",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/carriers",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/settings",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/categories",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/attributes",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/reviews",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/returns",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/inventory",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/audit",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/refunds",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/staff",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/reports",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/messages",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/subscribers",
+        "status": 200
+      },
+      {
+        "path": "/api/admin/media",
+        "status": 200
+      }
+    ]
+  },
+  "database": {
+    "connected": true,
+    "designProducts": 16,
+    "totalProducts": 16,
+    "missingImages": []
+  },
+  "design": {
+    "brand": "trendythread",
+    "styleCategories": 3,
+    "occasions": 6
+  },
+  "migrations": {
+    "applied": [],
+    "verified": true,
+    "issues": [],
+    "history": [
+      {
+        "id": "001-treandythread",
+        "title": "TreandyThread design catalog, settings and indexes",
+        "checksum": "9146953ac0ca42f07b28893735f49326daeafdcb01ab31e3f4349123ff765321",
+        "state": "completed",
+        "attempts": 1,
+        "finishedAt": "2026-11-27T05:38:59.294Z"
+      },
+      {
+        "id": "002-home-content",
+        "title": "Managed Home style and occasion cards",
+        "checksum": "b694951a6d29fd5f3f628604274bd518520b752e55eafa1eb0a2abaa9f062c6b",
+        "state": "completed",
+        "attempts": 1,
+        "finishedAt": "2026-11-27T05:38:59.302Z"
+      },
+      {
+        "id": "003-trendythread-brand",
+        "title": "Normalize store branding to trendythread",
+        "checksum": "9324a12bd557f774855aa2a44fcb19adaeb03e2bed6d1ff8ead0b35a47916256",
+        "state": "completed",
+        "attempts": 1,
+        "finishedAt": "2026-11-27T06:09:46.548Z"
+      }
+    ]
+  },
+  "payments": {
+    "active": "cod",
+    "codEnabled": true,
+    "configured": {
+      "razorpayKeyId": false,
+      "razorpayKeySecret": false,
+      "razorpayWebhookSecret": false,
+      "stripeSecretKey": false,
+      "stripeWebhookSecret": false,
+      "cloudinaryCloudName": false,
+      "cloudinaryApiKey": false,
+      "cloudinaryApiSecret": false
+    }
+  },
+  "providerTransactionsPerformed": false
+}

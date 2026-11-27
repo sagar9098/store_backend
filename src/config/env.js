@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 export const BACKEND_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const parentRoot = path.dirname(BACKEND_ROOT);
-export const ROOT = fs.existsSync(path.join(parentRoot, 'frontend', 'package.json')) ? parentRoot : BACKEND_ROOT;
+export const ROOT = BACKEND_ROOT;
 dotenv.config({
   path: path.join(ROOT, '.env'),
   quiet: true

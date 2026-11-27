@@ -1,29 +1,8 @@
-import * as catalog from './steps/001-catalog.js';
-import * as settings from './steps/002-settings.js';
-import * as accounts from './steps/003-accounts-orders.js';
-import * as indexes from './steps/004-indexes.js';
-export const migrations = [{
-  id: '001-catalog',
-  title: 'Managed categories, attributes and legacy SKUs',
-  file: 'steps/001-catalog.js',
-  dependencies: ['helpers.js'],
-  ...catalog
-}, {
-  id: '002-settings',
-  title: 'Missing storefront content and commerce defaults',
-  file: 'steps/002-settings.js',
-  dependencies: ['helpers.js', 'defaults/002-settings.json'],
-  ...settings
-}, {
-  id: '003-accounts-orders',
-  title: 'Legacy account, order and refund bookkeeping',
-  file: 'steps/003-accounts-orders.js',
-  dependencies: ['helpers.js'],
-  ...accounts
-}, {
-  id: '004-indexes',
-  title: 'Additive unique, lookup and expiry indexes',
-  file: 'steps/004-indexes.js',
-  dependencies: ['helpers.js', 'defaults/004-indexes.json'],
-  ...indexes
-}];
+import * as storefront from './steps/001-treandythread.js';
+import * as home from './steps/002-home-content.js';
+import * as branding from './steps/003-trendythread-brand.js';
+export const migrations = [
+ {id:'001-treandythread',title:'TreandyThread design catalog, settings and indexes',file:'steps/001-treandythread.js',dependencies:['../shared/seeds/design.catalog.js','../shared/seeds/design-site.json','support/indexes.js','defaults/indexes.json','helpers.js'],...storefront},
+ {id:'002-home-content',title:'Managed Home style and occasion cards',file:'steps/002-home-content.js',dependencies:['defaults/home-content.json'],...home},
+ {id:'003-trendythread-brand',title:'Normalize store branding to trendythread',file:'steps/003-trendythread-brand.js',...branding}
+];

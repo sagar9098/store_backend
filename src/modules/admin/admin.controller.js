@@ -2,6 +2,7 @@ import { audit } from '../operations/operations.service.js';
 import { saveAdminProduct } from '../products/product.admin.service.js';
 import { storeImage } from '../media/media.service.js';
 import { experienceInput } from '../settings/experience.validation.js';
+import { storefrontInput } from '../settings/storefront.validation.js';
 import { seoInput, socialProofInput } from '../../shared/utils/seo.validation.js';
 import { mongoose, fs, path, crypto, ROOT, config, production, z, bcrypt, Product, User, Order, Coupon, Setting, Media, Carrier, Subscriber, Message, auth, admin, sessionCookie, publicUser, encrypt, cleanSvg, fail, publicPayments, integrations, beginPayment, verifyRazorpay, refreshStripe, calculateCart, createOrder, changeOrderStatus, loginLimit, id, email, address, image, transform, productInput, carrierInput, safeId, cartInput, couponInput, uploads, upload } from '../../shared/helpers/controller-context.js';
 export const getAdminDashboard = async (req, res) => {
@@ -141,6 +142,7 @@ export const getAdminSettings = async (req, res) => {
 };
 export const putAdminSettings = async (req, res) => {
   const schema = z.object({
+    storefront: storefrontInput.optional(),
     commerce: z.object({ notifyOrderUpdates: z.boolean().optional(), emailOrderUpdates: z.boolean().optional(), returnDays: z.number().int().min(0).max(90), returnsEnabled: z.boolean(), exchangeEnabled: z.boolean(), taxRate: z.number().min(0).max(50), taxIncluded: z.boolean(), maintenance: z.boolean(), maintenanceMessage: z.string().max(500), gstin: z.string().max(30).optional() }).optional(),
     experience: experienceInput.optional(),
     seo: seoInput.optional(),

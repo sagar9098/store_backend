@@ -4,7 +4,7 @@ import request from 'supertest';
 import crypto from 'node:crypto';
 import { app } from '../../src/app.js';
 import { connectDatabase, closeDatabase } from '../../src/config/database.js';
-import { seedDatabase } from '../../src/shared/seeds/catalog.seed.js';
+import { seedDatabase } from '../fixtures/legacy-catalog.seed.js';
 import { Product, User, Order, Setting } from '../../src/models.js';
 import { AuthToken, InventoryTransaction, Notification, ReturnRequest } from '../../src/modules/operations/operations.model.js';
 const admin = request.agent(app),

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
 import request from 'supertest';
 import {connectDatabase,closeDatabase} from '../../src/config/database.js';
-import {seedDatabase} from '../../src/shared/seeds/catalog.seed.js';
+import {seedDatabase} from '../fixtures/legacy-catalog.seed.js';
 import {app} from '../../src/app.js';
 import {Product,User,Order,Setting} from '../../src/models.js';
 import {rentalPeriod} from '../../src/modules/orders/orders.service.js';
